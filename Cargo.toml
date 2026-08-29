@@ -11,7 +11,7 @@ publish = false
 
 [dependencies]
 anyhow = "=1.0.100"
-c2pa = { version = "=0.90.3", default-features = false, features = ["rust_native_crypto"] }
+c2pa = { version = "=0.90.15", default-features = false, features = ["rust_native_crypto"] }
 chrono = { version = "=0.4.45", default-features = false, features = ["clock", "serde"] }
 clap = { version = "=4.5.48", features = ["derive"] }
 hex = "=0.4.3"
